@@ -1,0 +1,26 @@
+Just wrapped up a personal data project I'm pretty excited about.
+
+I've been reading Atomic Habits and wanted to actually measure whether small daily habits compound over time. So I built a habit tracking system that monitors 9 different habits across my day - learning time, reading, workouts, sleep quality, and staying connected with family and friends.
+
+Instead of manually creating charts every week, I automated the entire workflow. Python scripts generate the data and create an Excel dashboard with visualizations including a calendar heatmap that shows my daily performance over 34 days.
+
+Some interesting findings:
+- My habit completion drops 15% on weekends (didn't realize it was that consistent)
+- Strong correlation between learning and reading - when I do one, I usually do the other
+- Even though I'm net positive on savings, I overspent 85% of individual days (that was a wake-up call)
+
+The tech stack: Python, Pandas, NumPy, xlsxwriter for automated Excel generation
+
+What I learned: The act of tracking itself makes you more accountable. Building this project reinforced that measurement changes behavior, which is pretty powerful.
+
+Check out the code and dashboard: [GitHub link]
+
+#DataAnalytics #Python #PersonalDevelopment #DataScience
+
+---
+
+NOTES FOR YOU:
+- Replace [GitHub link] with your actual repo URL after you push
+- Feel free to adjust the tone to match your usual LinkedIn style
+- You can add a screenshot of the calendar heatmap as an image
+- Delete this file after posting

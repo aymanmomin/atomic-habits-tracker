@@ -1,0 +1,35 @@
+Date,Day,Week,IsWeekend,Learning_Done,Learning_Minutes,Learning_Type,Reading_Done,Pages_Read,Current_Book,Book_Finished,Total_Books_Completed,Weekly_Income,Daily_Expense,Workout_Done,Workout_Minutes,Cardio_Done,Cardio_Minutes,Steps,Water_Glasses,Sleep_Hours,Sleep_Time,Wake_Time,Family_Checkin,Friend_Contact,Friend_Name,Habits_Completed,Total_Habits,Completion_Rate
+2026-01-01,Thursday,1,False,True,48,Video+Project,True,44,Atomic Habits - James Clear,False,0,0.0,66.15,True,47,True,28,991,10,7.7,11:30 PM,7:00 AM,True,False,,7,9,77.8
+2026-01-02,Friday,1,False,True,98,Course,True,47,Atomic Habits - James Clear,False,0,0.0,15.1,False,0,True,25,9763,5,6.7,12:30 AM,7:00 AM,True,False,,6,9,66.7
+2026-01-03,Saturday,1,True,False,0,None,True,32,Atomic Habits - James Clear,False,0,0.0,35.72,False,0,True,24,13066,5,7.7,11:00 PM,7:00 AM,True,False,,6,9,66.7
+2026-01-04,Sunday,1,True,True,82,Reading,False,0,Atomic Habits - James Clear,False,0,337.0,32.6,True,56,True,26,1046,6,7.7,11:30 PM,7:00 AM,True,False,,6,9,66.7
+2026-01-05,Monday,2,False,True,104,Project,True,70,Atomic Habits - James Clear,False,0,0.0,18.29,True,54,False,0,8262,6,7.0,11:30 PM,7:00 AM,True,False,,7,9,77.8
+2026-01-06,Tuesday,2,False,True,136,Video,True,61,Atomic Habits - James Clear,False,0,0.0,14.15,True,38,True,23,11509,6,7.2,11:30 PM,7:00 AM,True,False,,8,9,88.9
+2026-01-07,Wednesday,2,False,True,51,Reading,True,40,Atomic Habits - James Clear,False,0,0.0,21.33,True,42,True,29,12532,3,7.9,11:00 PM,7:00 AM,True,False,,8,9,88.9
+2026-01-08,Thursday,2,False,True,79,Video+Project,True,48,Atomic Habits - James Clear,False,0,0.0,9.54,False,0,False,0,5050,3,8.2,12:00 AM,7:00 AM,True,True,Sarah,5,9,55.6
+2026-01-09,Friday,2,False,True,92,Course,True,79,The Psychology of Money - Morgan Housel,True,1,0.0,28.78,True,45,True,26,14813,4,6.6,11:00 PM,7:00 AM,True,False,,7,9,77.8
+2026-01-10,Saturday,2,True,True,53,Reading+Course,True,38,The Psychology of Money - Morgan Housel,False,1,0.0,43.94,True,46,False,0,9735,4,7.9,12:30 AM,7:00 AM,False,False,,6,9,66.7
+2026-01-11,Sunday,2,True,True,101,Reading+Course,True,45,The Psychology of Money - Morgan Housel,False,1,337.0,8.38,True,37,True,15,1792,6,8.3,12:00 AM,7:00 AM,True,False,,7,9,77.8
+2026-01-12,Monday,3,False,True,130,Project,True,38,The Psychology of Money - Morgan Housel,False,1,0.0,28.24,True,37,False,0,9559,9,7.2,12:30 AM,7:00 AM,True,False,,8,9,88.9
+2026-01-13,Tuesday,3,False,True,131,Video+Project,False,0,The Psychology of Money - Morgan Housel,False,1,0.0,84.16,True,57,True,21,11675,7,7.1,11:30 PM,7:00 AM,True,False,,7,9,77.8
+2026-01-14,Wednesday,3,False,True,148,Reading+Course,True,71,The Psychology of Money - Morgan Housel,False,1,0.0,27.54,False,0,False,0,3681,9,6.9,12:30 AM,7:00 AM,True,False,,5,9,55.6
+2026-01-15,Thursday,3,False,True,45,Project,True,80,The Psychology of Money - Morgan Housel,False,1,0.0,19.28,True,53,False,0,13885,7,7.1,11:00 PM,7:00 AM,True,True,Mike,7,9,77.8
+2026-01-16,Friday,3,False,True,52,Reading,True,62,The Psychology of Money - Morgan Housel,False,1,0.0,22.97,True,46,True,20,939,7,7.3,11:30 PM,7:00 AM,True,False,,7,9,77.8
+2026-01-17,Saturday,3,True,True,55,Project,True,66,Deep Work - Cal Newport,True,2,0.0,43.69,True,52,True,23,1114,6,6.5,11:00 PM,7:00 AM,True,False,,6,9,66.7
+2026-01-18,Sunday,3,True,True,78,Course,False,0,Deep Work - Cal Newport,False,2,337.0,42.59,True,35,True,24,14611,6,7.8,12:00 AM,7:00 AM,True,False,,7,9,77.8
+2026-01-19,Monday,4,False,True,62,Video,True,36,Deep Work - Cal Newport,False,2,0.0,17.33,True,36,False,0,13195,6,7.0,11:00 PM,7:00 AM,True,False,,7,9,77.8
+2026-01-20,Tuesday,4,False,True,80,Reading,True,79,Deep Work - Cal Newport,False,2,0.0,118.79,True,44,True,28,8916,7,7.6,12:00 AM,7:00 AM,True,False,,8,9,88.9
+2026-01-21,Wednesday,4,False,True,61,Reading,True,80,Deep Work - Cal Newport,False,2,0.0,15.6,True,51,True,18,12586,6,8.4,11:30 PM,7:00 AM,True,False,,8,9,88.9
+2026-01-22,Thursday,4,False,True,65,Course,False,0,Deep Work - Cal Newport,False,2,0.0,104.19,True,59,True,22,14450,9,8.2,12:30 AM,7:00 AM,True,True,Priya,8,9,88.9
+2026-01-23,Friday,4,False,True,84,Course,True,72,Deep Work - Cal Newport,False,2,0.0,79.7,False,0,False,0,5627,10,7.2,11:00 PM,7:00 AM,True,False,,6,9,66.7
+2026-01-24,Saturday,4,True,False,0,None,True,46,Deep Work - Cal Newport,False,2,0.0,95.79,True,55,True,18,1680,6,7.9,11:00 PM,7:00 AM,True,False,,6,9,66.7
+2026-01-25,Sunday,4,True,True,132,Video+Project,False,0,Deep Work - Cal Newport,False,2,337.0,28.94,True,60,True,25,13434,5,7.5,12:30 AM,7:00 AM,True,False,,7,9,77.8
+2026-01-26,Monday,5,False,True,115,Course,True,72,"Thinking, Fast and Slow - Daniel Kahneman",True,3,0.0,25.16,False,0,True,24,14829,8,6.9,12:00 AM,7:00 AM,True,False,,7,9,77.8
+2026-01-27,Tuesday,5,False,True,72,Reading+Course,True,80,"Thinking, Fast and Slow - Daniel Kahneman",False,3,0.0,24.88,True,51,True,25,2338,8,6.9,11:30 PM,7:00 AM,True,False,,7,9,77.8
+2026-01-28,Wednesday,5,False,True,105,Reading+Course,False,0,"Thinking, Fast and Slow - Daniel Kahneman",False,3,0.0,84.87,True,36,False,0,11273,6,8.3,11:00 PM,7:00 AM,True,False,,6,9,66.7
+2026-01-29,Thursday,5,False,True,147,Video+Project,True,33,"Thinking, Fast and Slow - Daniel Kahneman",False,3,0.0,28.76,True,34,False,0,12578,9,7.7,12:30 AM,7:00 AM,True,True,Alex,8,9,88.9
+2026-01-30,Friday,5,False,False,0,None,True,60,"Thinking, Fast and Slow - Daniel Kahneman",False,3,0.0,12.52,False,0,True,30,10249,8,7.0,12:00 AM,7:00 AM,True,False,,7,9,77.8
+2026-01-31,Saturday,5,True,True,62,Course,True,74,"Thinking, Fast and Slow - Daniel Kahneman",False,3,0.0,72.84,True,40,True,28,1360,10,8.4,11:00 PM,7:00 AM,True,False,,8,9,88.9
+2026-02-01,Sunday,5,True,True,93,Project,True,52,"Thinking, Fast and Slow - Daniel Kahneman",False,3,337.0,8.9,False,0,False,0,6009,10,8.3,12:30 AM,7:00 AM,True,False,,6,9,66.7
+2026-02-02,Monday,6,False,True,48,Project,True,73,How to Win Friends - Dale Carnegie,True,4,0.0,25.86,False,0,False,0,5187,9,7.7,11:00 PM,7:00 AM,True,False,,6,9,66.7
+2026-02-03,Tuesday,6,False,True,104,Course,True,54,How to Win Friends - Dale Carnegie,False,4,0.0,9.55,True,58,True,28,8670,10,6.6,12:00 AM,7:00 AM,True,False,,8,9,88.9

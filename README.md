@@ -37,12 +37,12 @@ pip install -r requirements.txt
 
 Generate data:
 ```bash
-python generate_data.py
+python src/generate_data.py
 ```
 
 Create dashboard:
 ```bash
-python create_excel_dashboard_v2.py
+python src/create_excel_dashboard_v2.py
 ```
 
 Open `Atomic_Habits_Dashboard_v2.xlsx` to see the visualizations.
@@ -80,6 +80,14 @@ From 34 days of tracking:
 
 The calendar heatmap revealed clear momentum patterns and helped identify when I was building streaks versus slipping.
 
+## Screenshots
+
+### Dashboard Overview
+![Habit Tracking Dashboard](images/habits_dashboard.png)
+
+### Calendar Heatmap
+![Habit Completion Calendar](images/habits_calendar_heatmap.png)
+
 ## Dashboard Contents
 
 The Excel file includes:
@@ -93,13 +101,20 @@ The Excel file includes:
 
 ```
 atomic-habits-tracker/
-├── generate_data.py              # Creates habit dataset
-├── create_excel_dashboard_v2.py  # Generates Excel dashboard
-├── habits_data.csv               # Sample data output
-├── requirements.txt              # Python dependencies
-├── DATA_DICTIONARY.md            # Variable definitions
-├── INTERVIEW_GUIDE.md            # Project talking points
-└── README.md                     # This file
+├── src/
+│   ├── generate_data.py              # Creates habit dataset
+│   └── create_excel_dashboard_v2.py  # Generates Excel dashboard
+├── data/
+│   └── habits_data.csv               # Sample data output
+├── images/
+│   ├── dashboard.png                 # Dashboard screenshot
+│   └── calendar_heatmap.png          # Heatmap visualization
+├── README.md                         # Project overview
+├── DATA_DICTIONARY.md                # Variable definitions
+├── PROJECT_WALKTHROUGH.md            # Detailed guide for interviewers
+├── requirements.txt                  # Python dependencies
+├── index.html                        # GitHub Pages landing page
+└── LICENSE                           # MIT License
 ```
 
 ## Use Cases

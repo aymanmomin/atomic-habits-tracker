@@ -202,7 +202,7 @@ for i, date in enumerate(date_range):
 df = pd.DataFrame(data)
 
 # Save to CSV
-df.to_csv('habits_data.csv', index=False)
+df.to_csv('../data/habits_data.csv', index=False)
 
 print(
     f"✅ Generated {len(df)} days of habit tracking data (Jan 1 - Feb 3, 2026)")
@@ -220,4 +220,4 @@ print(f"   Total pages read: {df['Pages_Read'].sum()} pages")
 print(f"   Average steps: {df['Steps'].mean():.0f} steps/day")
 print(
     f"   Days with 8+ glasses of water: {(df['Water_Glasses'] >= 8).sum()} days")
-print(f"\nData saved to: habits_data.csv")
+print("\nData saved to: data/habits_data.csv")

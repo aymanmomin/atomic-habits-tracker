@@ -12,12 +12,12 @@ print("Creating Excel Dashboard with xlsxwriter")
 print("=" * 70)
 
 # Load data
-df = pd.read_csv('habits_data.csv')
+df = pd.read_csv('../data/habits_data.csv')
 df['Date'] = pd.to_datetime(df['Date'])
 df = df.fillna('')  # Replace NaN with empty string
 
 # Create workbook with NaN handling
-wb = xlsxwriter.Workbook('Atomic_Habits_Dashboard_v2.xlsx', {
+wb = xlsxwriter.Workbook('../Atomic_Habits_Dashboard_v2.xlsx', {
                          'nan_inf_to_errors': True})
 
 # Define formats

@@ -1,6 +1,8 @@
-# Talking About This Project
+# Project Walkthrough
 
-Quick reference for explaining the Atomic Habits Tracker in interviews or when someone visits the repo.
+**Thanks for checking out this project!** If you're an interviewer or just curious about the work, this guide explains the thinking behind it, the technical approach, and what I learned building it.
+
+Feel free to jump to any section that interests you.
 
 ## The 2-Minute Overview
 

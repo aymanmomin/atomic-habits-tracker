@@ -13,14 +13,13 @@ The tech stack: Python, Pandas, NumPy, xlsxwriter for automated Excel generation
 
 What I learned: The act of tracking itself makes you more accountable. Building this project reinforced that measurement changes behavior, which is pretty powerful.
 
-Check out the code and dashboard: [GitHub link]
+Check out the code and dashboard: https://github.com/aymanmomin/atomic-habits-tracker
 
 #DataAnalytics #Python #PersonalDevelopment #DataScience
 
 ---
 
 NOTES FOR YOU:
-- Replace [GitHub link] with your actual repo URL after you push
 - Feel free to adjust the tone to match your usual LinkedIn style
 - You can add a screenshot of the calendar heatmap as an image
 - Delete this file after posting

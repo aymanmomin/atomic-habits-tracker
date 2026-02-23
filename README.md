@@ -132,5 +132,5 @@ MIT License - see [LICENSE](LICENSE) file for details.
 
 This is a personal project built to practice data analysis skills and explore whether habit tracking actually helps with consistency. The data is synthetically generated but based on realistic behavioral patterns.
 
-For talking points about this project in interviews, see [INTERVIEW_GUIDE.md](INTERVIEW_GUIDE.md).
+**Want more context?** Check out [PROJECT_WALKTHROUGH.md](PROJECT_WALKTHROUGH.md) for detailed explanations and technical deep dives.
 
